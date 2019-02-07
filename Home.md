@@ -1,6 +1,5 @@
 # Welcome to the Force Framework wiki!
 
-# What is Force Framework: 
 A lightweight and fast HTML/CSS Framework designed for the Designers & Developers to compete with Performance.
 A lightweight Front-end Framework for Ultra Fast Landing Pages Development.
 
