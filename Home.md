@@ -1,12 +1,15 @@
 # Welcome to the Force Framework wiki!
 
-A lightweight and fast HTML/CSS Framework designed for the Designers & Developers to compete with Performance.
-A lightweight Front-end Framework for Ultra Fast Landing Pages Development.
+Lightweight and Powerful - Opensource Front-end Framework (HTML/CSS). Crafted for the Developers.
 
-_Inspiration behind creating Force Framework is to deliver the Optimized and Light weight webpages, Microsites with UltraSpeed and SEO optimized coding standards. Size of library is currently ~35kb, CSS is based on minimal code with min versions. Use of JavaScript is none. Where it's required, only at that instance javascript codes and module included._
+## Lightweight & Powerful Framework
+Create your Microsites, Landing pages, Web pages, Applications with Force Framework. Library size of Force Framework is Light weight. Featured with High performance, Accessibility, Optimized Code, onpage SEO, Best practice, Coding standards that loads with Ultra Speed.
 
-Force Framework ensures for delivering the fast pages with minimal codes and minimal javascript. I have done work on the HTML clean code, CSS light weight library, Library management, SEO Enhanced Coding, Accessible Rich Internet Applications coding, Mobile First pages and other vitals features without the JavaScript*.
+## How Force Framework works
+Working with Force Framework is simply easy. Just download the library and create your first template with this basic layout. You can check the more layouts in documentation page.
 
-[I don't hate JavaScript, But why to load them if not required at that instance. Think about this and ask me!!](http://dograsweblog.com/force-framework/)
+## Products built on Force Framework
+Force Framework is tailored with great core features and light weight library. Many products are built on Force Framework as core Front-end tenchnology (HTML/CSS) and this is a proud moment.
 
-
+© 2017 - 2024 | Force Framework | Opensource
+https://letsforce.com/
